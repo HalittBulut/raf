@@ -15,11 +15,12 @@ Fences'a benzer ama temel farkı şu: raf bir kopya değil, diskteki klasörün 
 - **Klasör aynası raflar:** her raf diskteki bir klasörü gösterir. Klasöre dışarıdan eklenen dosya yarım saniye içinde rafta belirir.
 - **Alan çizerek raf oluşturma:** masaüstünde bir alan çiz, adını ve klasörünü seç, raf oradadır.
 - **Sürükle bırak:** raflar arasında ve Explorer'a taşıma, `Ctrl` ile kopyalama. Aynı ad varsa hiçbir dosyanın üzerine yazılmaz.
-- **Odak modu:** o an gereken raflar görünür, gerisi gizlenir. Ders, proje, oyun gibi modlar arasında tek tuşla geçilir.
+- **Odak modu:** o an gereken raflar görünür, gerisi gizlenir. Ders, proje, oyun gibi modlar arasında tek tuşla geçilir; her mod kendi duvar kâğıdını getirir ve seçilen programları açar.
+- **Oyunda kenara çekilme:** tam ekran bir oyun açılınca raflar kendiliğinden gizlenir, oyun kapanınca geri gelir.
 - **Gruplu pencere geçişi:** Alt+Tab'a alternatif, açık pencereleri moda göre gruplayan ve canlı önizleme gösteren geçiş ekranı.
-- **Düzenleme kuralları:** uzantı, ad deseni, tarih, boyut gibi kurallarla masaüstündeki hangi öğenin hangi rafa ait olduğunu tanımlama.
 - **Hızlı önizleme:** rafta bir öğe seçip `Space`'e basınca dosya açılmadan önizlenir.
 - **Sağ tık kısayolları:** Explorer'da bir klasöre sağ tıklayıp onu raf olarak açma, rafın boş alanından terminali o klasörde başlatma.
+- **Katlama ve önizleme:** raf başlık şeridine katlanabilir, raftaki dosyalar kendi küçük önizlemesiyle görünür.
 - **Çoklu ekran desteği:** konumlar fiziksel piksel olarak saklanır, farklı ölçekli ekranlarda raflar doğru yerde açılır.
 
 ## Teknik
@@ -31,7 +32,7 @@ Fences'a benzer ama temel farkı şu: raf bir kopya değil, diskteki klasörün 
 
 ## Durum
 
-Aktif geliştiriliyor. Raflar, odak modu ve pencere geçişi çalışıyor, otomatik düzenleme aşaması sürüyor.
+Aktif geliştiriliyor. Raflar, odak modu ve pencere geçişi çalışıyor. Sıradaki aşama otomatik düzenleme: uzantı, ad deseni, tarih ve boyut kurallarıyla masaüstündeki öğeleri ait oldukları rafa toplamak. Kural modeli ve sınıflandırıcı hazır, kural ekranı geliştiriliyor.
 
 ---
 
