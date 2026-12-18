@@ -18,12 +18,14 @@ Fences'a benzer ama temel farkı şu: raf bir kopya değil, diskteki klasörün 
 - **Odak modu:** o an gereken raflar görünür, gerisi gizlenir. Ders, proje, oyun gibi modlar arasında tek tuşla geçilir.
 - **Gruplu pencere geçişi:** Alt+Tab'a alternatif, açık pencereleri moda göre gruplayan ve canlı önizleme gösteren geçiş ekranı.
 - **Düzenleme kuralları:** uzantı, ad deseni, tarih, boyut gibi kurallarla masaüstündeki hangi öğenin hangi rafa ait olduğunu tanımlama.
+- **Hızlı önizleme:** rafta bir öğe seçip `Space`'e basınca dosya açılmadan önizlenir.
+- **Sağ tık kısayolları:** Explorer'da bir klasöre sağ tıklayıp onu raf olarak açma, rafın boş alanından terminali o klasörde başlatma.
 - **Çoklu ekran desteği:** konumlar fiziksel piksel olarak saklanır, farklı ölçekli ekranlarda raflar doğru yerde açılır.
 
 ## Teknik
 
 - C# · WPF · .NET 8, masaüstü katmanı ve pencere yönetimi için Win32 API
-- 100+ otomatik test
+- 700'ü aşkın otomatik kontrol; kullanıcının ekranına dokunmadan ayrı bir Windows masaüstünde çalışır
 - Aşamalı yol haritası: raflar → odak modu → pencere geçişi → otomatik düzenleme
 - Her iş ayrı dalda geliştirilir, ana dala test geçtikten sonra girer
 
